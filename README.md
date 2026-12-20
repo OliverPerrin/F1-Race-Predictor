@@ -27,6 +27,10 @@ A small end-to-end project: it collects qualifying and race data with FastF1, bu
 
 The dashboard has three views: historic weekends, a simulation of an upcoming weekend based on each driver's recent form, and model diagnostics. The hosted dashboard sleeps when idle and takes a moment to wake.
 
+### Background
+
+I watched Andrew Ng's Coursera course to learn the basics, then Stanford lectures (doing the exams and all) and Karpathy videos, which is what got me started on this and [LexiMind](https://github.com/OliverPerrin/LexiMind).
+
 ### Results
 
 Data was last refreshed on 22 September 2026: 1,267 qualifying entries across 62 weekends from 2024 to 2026, up to round 14, the Spanish Grand Prix. Scores are from a random 20% hold-out of 253 samples per model.
